@@ -1,0 +1,6 @@
+spring:
+  data:
+    mongodb:
+      uri:mongodb+srv://202351050786_db_user:mO6s5VsjZVDMvwoj@cluster0.85ld7d5.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0
+
+
